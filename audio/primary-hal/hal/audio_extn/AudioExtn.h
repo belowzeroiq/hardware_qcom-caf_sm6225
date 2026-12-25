@@ -35,6 +35,7 @@
 #define AUDIOEXTN_H
 #include <atomic>
 #include <cutils/str_parms.h>
+#include <memory>
 #include <set>
 #include <atomic>
 #include <unordered_map>
