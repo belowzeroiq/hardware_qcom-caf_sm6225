@@ -33,6 +33,7 @@
 #include <stdint.h>
 #include <IOffloadManager.h>
 #include "IPACM_Defs.h"
+#include <vector>
 
 using RET = ::IOffloadManager::RET;
 using Prefix = ::IOffloadManager::Prefix;
