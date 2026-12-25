@@ -100,6 +100,7 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 #include <errno.h>
 #include <math.h>
+#include <memory>
 #include "AudioCommon.h"
 #include <fcntl.h>
 #include <dirent.h>
